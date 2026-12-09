@@ -28,6 +28,7 @@ import java.lang.reflect.Method;
 import javax.annotation.PostConstruct;
 
 public class PostConstructAdapterFactory implements TypeAdapterFactory {
+  // TEST
   // copied from https://gist.github.com/swankjesse/20df26adaf639ed7fd160f145a0b661a
   @Override
   public <T> TypeAdapter<T> create(Gson gson, TypeToken<T> type) {
