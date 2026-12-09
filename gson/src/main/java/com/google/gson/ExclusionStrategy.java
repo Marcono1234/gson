@@ -18,7 +18,7 @@ package com.google.gson;
 
 /**
  * A strategy (or policy) definition that is used to decide whether or not a field or class should
- * be serialized or deserialized as part of the JSON output/input.
+ * be serialized or deserialized as part of the JSON output/input. TEST.
  *
  * <p>The following are a few examples that show how you can use this exclusion mechanism.
  *
